@@ -167,7 +167,7 @@
     ora "8.2.0"
     rxjs "7.8.2"
 
-"@angular/build@^20.2.1":
+"@angular/build@20.2.1":
   version "20.2.1"
   resolved "https://registry.yarnpkg.com/@angular/build/-/build-20.2.1.tgz#d4ed71ff83be9599a606c77e41dcd2c5d524ed12"
   integrity sha512-FLiNDUhqCkU7EyODwPl8EZMubWdQG62ynczeLcHGtHOA2/Wiv+CvCP58GbuznZSslEcyyyE7MsEy3ZvsjxZuIA==
@@ -201,7 +201,7 @@
   optionalDependencies:
     lmdb "3.4.2"
 
-"@angular/cli@^20.2.1":
+"@angular/cli@20.2.1":
   version "20.2.1"
   resolved "https://registry.yarnpkg.com/@angular/cli/-/cli-20.2.1.tgz#7bcd6e7697069d568e9ff364fb24ebbf7ae2788c"
   integrity sha512-uKuq4+7EcEer7ixe6cYAAe8/WOvDIbLd/F7ZCMCb5dCGkGRoQKgodo6sorwZUpGvyuXO+mCYarTXzrBrY2b/Cg==
@@ -225,17 +225,17 @@
     yargs "18.0.0"
     zod "3.25.76"
 
-"@angular/common@^20.2.0":
-  version "20.2.3"
-  resolved "https://registry.yarnpkg.com/@angular/common/-/common-20.2.3.tgz#50b9007531e330c04e9c886f591ac49807bdf8c3"
-  integrity sha512-QLffWL8asy2oG7p3jvoNmx9s1V1WuJAm6JmQ1S8J3AN/BxumCJan49Nj8rctP8J4uwJDPQV48hqbXUdl1v7CDg==
+"@angular/common@20.2.0":
+  version "20.2.0"
+  resolved "https://registry.yarnpkg.com/@angular/common/-/common-20.2.0.tgz#700cf44b7c9e5133494d577cded00fe8ae667372"
+  integrity sha512-mh0tF+QjCx1udoeBP4adOXVHVZ1E8okzT/yybYamD5abLiaMSSh4P50JTBuPmJgqqWo9MXDLOLTnKqBSv/FbZw==
   dependencies:
     tslib "^2.3.0"
 
-"@angular/compiler-cli@^20.2.0":
-  version "20.2.3"
-  resolved "https://registry.yarnpkg.com/@angular/compiler-cli/-/compiler-cli-20.2.3.tgz#c3bfef8802b4a566c298352f7082dd7e80523d7e"
-  integrity sha512-adLyPXmKbH8VZJCyOraaha+RPTdAjEBRTqwZ5YkjkViTMMANFkuj1w3pDwQsG3LFknRJ99aym+9neGINeAaI7A==
+"@angular/compiler-cli@20.2.0":
+  version "20.2.0"
+  resolved "https://registry.yarnpkg.com/@angular/compiler-cli/-/compiler-cli-20.2.0.tgz#7be199d66deab417077b471d98138336b71d701d"
+  integrity sha512-mZ7R7tMm1KMBZSCOKSeE9gb37u2ZGc5YlQ8bIgKo+Uik2uvXVDDG1NC/Qe/medYCriSGmI6HqfFce50Nx8/Uxg==
   dependencies:
     "@babel/core" "7.28.3"
     "@jridgewell/sourcemap-codec" "^1.4.14"
@@ -246,38 +246,38 @@
     tslib "^2.3.0"
     yargs "^18.0.0"
 
-"@angular/compiler@^20.2.0":
-  version "20.2.3"
-  resolved "https://registry.yarnpkg.com/@angular/compiler/-/compiler-20.2.3.tgz#0d6c6d689503d993789cedee86fd51ca3bb82246"
-  integrity sha512-vYGDluko8zAIWhQmKijhcGO0tzanwGONDRgbJ01mCqUsQV+XwmDgUUDZKrUY9uve0wxxM3Xvo4/BjEpGpeG75w==
+"@angular/compiler@20.2.0":
+  version "20.2.0"
+  resolved "https://registry.yarnpkg.com/@angular/compiler/-/compiler-20.2.0.tgz#f3e1b42cfb03108a555281ae1d90c1cfe128aa13"
+  integrity sha512-1kI7VFvuTODX/1TusUH/L1N+SDcDj9m/j/0Ewq+IKkizS4eOjgx+7UGBuTjw9yWZ7QQGEPdoQG9qsM2dhs9dUQ==
   dependencies:
     tslib "^2.3.0"
 
-"@angular/core@^20.2.0":
-  version "20.2.3"
-  resolved "https://registry.yarnpkg.com/@angular/core/-/core-20.2.3.tgz#9a06b401e56a9d5e8e402d3e80d2f17f8147f807"
-  integrity sha512-pFMfg11X8SNNZHcLa+wy4y+eAN3FApt+wPzaxkaXaJ64c+tyHcrPNLotoWgE0jmiw8Idn4gGjKAL/WC0uw5dQA==
+"@angular/core@20.2.0":
+  version "20.2.0"
+  resolved "https://registry.yarnpkg.com/@angular/core/-/core-20.2.0.tgz#2ffa570276ab3e736b5e8516fb7b6a344fe29556"
+  integrity sha512-4qXWdKYRFNlc1FfgNfYF5189rZ8BnvU5DN2iH2/djRdRJikpm3+JeEuFW7GFjF9dyjOE97x0S3dbVHs0c5mcYA==
   dependencies:
     tslib "^2.3.0"
 
-"@angular/forms@^20.2.0":
-  version "20.2.3"
-  resolved "https://registry.yarnpkg.com/@angular/forms/-/forms-20.2.3.tgz#c93485f9dd405d09f18a90af6ecb12292e6992f4"
-  integrity sha512-efMn/Hnspg91SzRTm69WpyGq0dgbCtWqUOrR0iZXTR/oDlJw9F/y/nrST36tOBwRNT0QQ2iU5z43iJY1Rl1Bng==
+"@angular/forms@20.2.0":
+  version "20.2.0"
+  resolved "https://registry.yarnpkg.com/@angular/forms/-/forms-20.2.0.tgz#347791401c8fca29f0182987035446a97b04b231"
+  integrity sha512-vG5FIMCGNDMbaWPSazd5Jv14cW+aVUg8G5ikWRSGU1aou7uzmzT2n+zpg4PDSxOFeNXuSZV3n5zJ5prM1NaYJg==
   dependencies:
     tslib "^2.3.0"
 
-"@angular/platform-browser@^20.2.0":
-  version "20.2.3"
-  resolved "https://registry.yarnpkg.com/@angular/platform-browser/-/platform-browser-20.2.3.tgz#8db6863267c488f581acaa4d45e4369f209ebe48"
-  integrity sha512-oNaRqcGUve+E/CwR9fJb8uern5rb7qNOis1bZRdPXq5rHKaWgDCxUPkoqxRi0EytorntuYsWYPUPW3ul4Ea9tw==
+"@angular/platform-browser@20.2.0":
+  version "20.2.0"
+  resolved "https://registry.yarnpkg.com/@angular/platform-browser/-/platform-browser-20.2.0.tgz#3e5638ae5dc0212aa7b2725c748cd106342afc16"
+  integrity sha512-0CyDeXLQixXAWRBq4vfwALo0a0/igtUH1bFkHBUy4u6Nku7S8K7GG/HDN0CGlpep9Xz9o0ghF1zfZHfmEQxlmg==
   dependencies:
     tslib "^2.3.0"
 
-"@angular/router@^20.2.0":
-  version "20.2.3"
-  resolved "https://registry.yarnpkg.com/@angular/router/-/router-20.2.3.tgz#3a6da3d0ef8caafd34889a7193b40a9d28eca223"
-  integrity sha512-r8yGJcxHPfeIHZOoyCxN2H4nMgBD/k4TVTFaq8MHf5ryy1iLzayIMPJTFaZe7xpwlJJuBYEjBrYfUN38fYKWgA==
+"@angular/router@20.2.0":
+  version "20.2.0"
+  resolved "https://registry.yarnpkg.com/@angular/router/-/router-20.2.0.tgz#d3188a98913eb22efc2730d3c7acd499bfaf34c3"
+  integrity sha512-pUrRVdgHkkd1b3GqHpuq/4YJTuNYGXWykg9t5MUjnt94H6gynpyEmYEZB+RNqwTTZLHgRRv9Y7JMRbwIdupNpA==
   dependencies:
     tslib "^2.3.0"
 
@@ -1451,10 +1451,115 @@
   resolved "https://registry.yarnpkg.com/@types/estree/-/estree-1.0.8.tgz#958b91c991b1867ced318bedea0e215ee050726e"
   integrity sha512-dWHzHa2WqEXI/O1E9OjrocMTKJl2mSrEolh1Iomrv6U+JuNwaHXsXx9bLu5gG7BUWFIN0skIQJQ/L1rIex4X6w==
 
-"@types/poool-access@^5.18.1":
+"@types/poool-access@5.18.1":
   version "5.18.1"
   resolved "https://registry.yarnpkg.com/@types/poool-access/-/poool-access-5.18.1.tgz#9c37149fa8d97b604995ca9f85736307dcfa9d7f"
   integrity sha512-QM10E6C1K5NoH6kmq1GsO4S0Qr07v1/Whc8/qtkfBiE3v6hwAYeJErjFHxeOW9RAzm6ts62ezsx7rD0Cjp2GZA==
+
+"@typescript/typescript-aix-ppc64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-aix-ppc64/-/typescript-aix-ppc64-7.1.2.tgz#27a5144eef48a58497c3e04aee84222449a18271"
+  integrity sha512-YsNgZa+GznqU44qLeZgixR7cwSCJO9WHuI0bf7CtPV8Z1knfzy5kIU/I+P5b4BLtNNLyz6OAbDHLzCFN+jJLpg==
+
+"@typescript/typescript-android-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-android-arm64/-/typescript-android-arm64-7.1.2.tgz#e4e8f406ea46a0ead3d289b51a5311a34d2745fc"
+  integrity sha512-n2PyVOnlJtU4vqVxi2U3DknIcKjuGwGgXBiOjo3UOmF2isK3a14iZGTeNBjUZSGcmaU2t8OBuEXOtq3oPv5Iqw==
+
+"@typescript/typescript-darwin-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-darwin-arm64/-/typescript-darwin-arm64-7.1.2.tgz#bbc2852a1a51500d42ceac77c0d16ed1bca1e5ce"
+  integrity sha512-ROVgh8dtipoZEPF/9iT0KXjmSYYqEvJkE0lZ04hCOXuJM7aaZk/cqorkjTTxTg5flNNmgTkinIMKLso7xsqQAA==
+
+"@typescript/typescript-darwin-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-darwin-x64/-/typescript-darwin-x64-7.1.2.tgz#ff58c40e9b3cb827e8ba362881995ead3b622608"
+  integrity sha512-M6lYqP/RRk/R7qhC1/1w529Ta9j+xPmPC07VVqJffPRDcSeV6gapFu3z6kpjv8pt5D3ukjjonG7OZ+6laa4A9Q==
+
+"@typescript/typescript-freebsd-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-freebsd-arm64/-/typescript-freebsd-arm64-7.1.2.tgz#a09be36f46741967542ee4cdd7ee242895a1854b"
+  integrity sha512-HwXqnoIqGZw5Tqkg6rErOfs2LSsvQDJ1+QwoPVVVlS5UI9mUIc0/h+yAO6guvSn4gg9RqfcvxP2kcIIV4CxGGw==
+
+"@typescript/typescript-freebsd-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-freebsd-x64/-/typescript-freebsd-x64-7.1.2.tgz#d4958a32f652dee556f4f29d76d3ce53e9366ab8"
+  integrity sha512-rrb0b6dPAgqvLCu6/dz7+urwmnikpWlbo7f75GjZTL1yZzM0KTiDH3o+2uKorWW0U2+EoUHnzDxMKKWOFXB/0A==
+
+"@typescript/typescript-linux-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-arm64/-/typescript-linux-arm64-7.1.2.tgz#a5212d732671f253dbccbed4c0c65334bc91d934"
+  integrity sha512-zq0kYEeJC23DfgGqh8muxOJEAhNxbWpsHpjz1iSex7sO7mX5tGZsLPmIGQO7IkJPQYNLxSQRX4FHpvH094uT1w==
+
+"@typescript/typescript-linux-arm@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-arm/-/typescript-linux-arm-7.1.2.tgz#335dac19663afed707437e0d278ac57ab100f3a0"
+  integrity sha512-FyanH4+/SarhqHEKDgTEObfKxoIWAlyMCwU37gAoZY9S3Fz6IOttqXQzL4QWac2hGZglbLw8RWyNiDcU9gGO0Q==
+
+"@typescript/typescript-linux-loong64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-loong64/-/typescript-linux-loong64-7.1.2.tgz#dd0dcc00dac9359aa1d15dcf5a926b285befa08d"
+  integrity sha512-0KSGwfqibTsLMvWZ7Y7jqZNeGYLpi8ckcbW9Ucm9/nuyIrbo305TcQcpDw0Cr+Mq5+LNnCLyYBjAsqtOb9q13w==
+
+"@typescript/typescript-linux-mips64el@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-mips64el/-/typescript-linux-mips64el-7.1.2.tgz#f7f38caf6cbe435372753d9735e5540ae677d185"
+  integrity sha512-XOOBsphHfdsTli6N7YE7NjkEVimdEABnlM1uebgI7nkmPJfJNjWcx9+y90UnKL/vY6w84XriVtClZySTb4VUTQ==
+
+"@typescript/typescript-linux-ppc64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-ppc64/-/typescript-linux-ppc64-7.1.2.tgz#be9904541c0fa24ce4f9ed360ad88d4248659880"
+  integrity sha512-39qp4v0NxL4XMmTpFks6IMSgsDmJnXKXCF7X/QQav3saRdETDIqd2CVN+z3zr/h9xywlwSt3/d+Wf7lmcn3Yow==
+
+"@typescript/typescript-linux-riscv64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-riscv64/-/typescript-linux-riscv64-7.1.2.tgz#3a76706fedf0c40f5ea6ddb79402e948a878d717"
+  integrity sha512-DLoZiLLG20x0PijSJ6dNzxrrzyTNRSzxg5tJQitP1kUp7noNuaZgVR2LGBnv0/wZQzvTNJZZ1JY5Accsu5GLXQ==
+
+"@typescript/typescript-linux-s390x@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-s390x/-/typescript-linux-s390x-7.1.2.tgz#f4c53554545c1a4b27fe7e976b4f2d6ebcd0f365"
+  integrity sha512-QM2qw0r6ipAknjGP+MAudLz8A6AWOy+Omy0MI7sFGRfP4XqcHOStZLS4IQa24wyfB6IilEo0jBnEcBpmIcRwyQ==
+
+"@typescript/typescript-linux-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-linux-x64/-/typescript-linux-x64-7.1.2.tgz#952e82ed7731ba04f8ed0f4eb6bb05908ad1466e"
+  integrity sha512-LSv/JtN5OWFCbptROBUlqgGaYF1f7oF8jDCvrZiGIUQJZZEfCWI6QPVzV3L/o8at0PavPSzrjVhfUPdpJvg0cg==
+
+"@typescript/typescript-netbsd-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-netbsd-arm64/-/typescript-netbsd-arm64-7.1.2.tgz#ad0f160860fbce02bdb4cdd885f9b325d3a21978"
+  integrity sha512-SIdelBM3Ez7gnKRKX7E+G3amRZxOfFOXNBG1+ctQ2o1WwXu1xv9vFUJZMNtEphmAA+X/kn1qMICra3Ere6xnBw==
+
+"@typescript/typescript-netbsd-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-netbsd-x64/-/typescript-netbsd-x64-7.1.2.tgz#a455acebdb0b19ac2a398f6350062710ce53325f"
+  integrity sha512-2ARc0RcV2C4ZMk5IGY2F7CwxQG109haDqKhW/ipjcqwcpirBA6Hsco80Fd1BEmEsEZZxRCNRsOTYDmry4hmvjg==
+
+"@typescript/typescript-openbsd-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-openbsd-arm64/-/typescript-openbsd-arm64-7.1.2.tgz#3eb25211d111db77fdb768507cad2e0b2f42a876"
+  integrity sha512-7jGJg4ONS55EDZ1XM9NjAh8KMzs12d8Z5D9fNmXZCENUV9w9DsbTi6+tuJkZz+duv/2qwG4DN/uAjl/Hjld/mw==
+
+"@typescript/typescript-openbsd-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-openbsd-x64/-/typescript-openbsd-x64-7.1.2.tgz#dc5b7d7872c2d937766afd27aab2d2c1afe83592"
+  integrity sha512-9eVxgWWbFYKitj1QdWooGuGtkRi9/G0voRkavzDSofnCeKk66fGTRnpl77JoeQvrQURQu2NdbE6W+1giO6Mpnw==
+
+"@typescript/typescript-sunos-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-sunos-x64/-/typescript-sunos-x64-7.1.2.tgz#d80fd9d825d049c1716e6b4a25536509abec5ce9"
+  integrity sha512-o38jupUDH8Q+JE1i8CKZU4Qo54LTmpwXec0zajQ9L/hxSR/C/9NRYWa1oTM5KOBIAiPKThx5zCWNs0UNEfIeLg==
+
+"@typescript/typescript-win32-arm64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-win32-arm64/-/typescript-win32-arm64-7.1.2.tgz#ac9df1a3f939986842446aec03d627f878d92bdc"
+  integrity sha512-rX04yghyJ/j+MHeTZ4tF+UEGxJd5ou3vN8/MhEP1HyiGwxDx+di6AWv7jfQppBW5L31d9eIraIgkI64SDwYiFA==
+
+"@typescript/typescript-win32-x64@7.1.2":
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/@typescript/typescript-win32-x64/-/typescript-win32-x64-7.1.2.tgz#0d902a22b801755e3a78800816bbeb8276f1b4ec"
+  integrity sha512-SNVdGaIOq1Ju3DwgbFp6ZgO3mLjR2Glav8VZkTVcfl3yrVVnU5XXKHLHzSNuuQzh/eB72A/+ekqeJ3vr8ofvgQ==
 
 "@vitejs/plugin-basic-ssl@2.1.0":
   version "2.1.0"
@@ -3200,7 +3305,14 @@ router@^2.2.0:
     parseurl "^1.3.3"
     path-to-regexp "^8.0.0"
 
-rxjs@7.8.2, rxjs@~7.8.0:
+rxjs@7.8.0:
+  version "7.8.0"
+  resolved "https://registry.yarnpkg.com/rxjs/-/rxjs-7.8.0.tgz#90a938862a82888ff4c7359811a595e14e1e09a4"
+  integrity sha512-F2+gxDshqmIub1KdvZkaEfGDwLNpPvk9Fs6LD/MyQxNgMds/WH9OdDDXOmxUZpME+iSK3rQCctkL0DYyytUqMg==
+  dependencies:
+    tslib "^2.1.0"
+
+rxjs@7.8.2:
   version "7.8.2"
   resolved "https://registry.yarnpkg.com/rxjs/-/rxjs-7.8.2.tgz#955bc473ed8af11a002a2be52071bf475638607b"
   integrity sha512-dhKf903U/PQZY6boNNtAGdWbG85WAbjT/1xYoZIC7FAY0yWapOBQVsVrDl58W86//e1VpMNBtRV4MaXfdMySFA==
@@ -3448,7 +3560,16 @@ stdin-discarder@^0.2.2:
   resolved "https://registry.yarnpkg.com/stdin-discarder/-/stdin-discarder-0.2.2.tgz#390037f44c4ae1a1ae535c5fe38dc3aba8d997be"
   integrity sha512-UhDfHmA92YAlNnCfhmq0VeNL5bDbiZGg7sZ2IvPsXubGkiNa9EC+tUTsjBRsYUAz87btI6/1wf4XoVvQ3uRnmQ==
 
-"string-width-cjs@npm:string-width@^4.2.0", string-width@^4.1.0:
+"string-width-cjs@npm:string-width@^4.2.0":
+  version "4.2.3"
+  resolved "https://registry.yarnpkg.com/string-width/-/string-width-4.2.3.tgz#269c7117d27b05ad2e536830a8ec895ef9c6d010"
+  integrity sha512-wKyQRQpjJ0sIp62ErSZdGsjMJWsap5oRNihHhu6G7JVO/9jIB6UyevL+tXuOqrng8j/cxKTWyWUwvSTriiZz/g==
+  dependencies:
+    emoji-regex "^8.0.0"
+    is-fullwidth-code-point "^3.0.0"
+    strip-ansi "^6.0.1"
+
+string-width@^4.1.0:
   version "4.2.3"
   resolved "https://registry.yarnpkg.com/string-width/-/string-width-4.2.3.tgz#269c7117d27b05ad2e536830a8ec895ef9c6d010"
   integrity sha512-wKyQRQpjJ0sIp62ErSZdGsjMJWsap5oRNihHhu6G7JVO/9jIB6UyevL+tXuOqrng8j/cxKTWyWUwvSTriiZz/g==
@@ -3475,7 +3596,14 @@ string-width@^7.0.0, string-width@^7.2.0:
     get-east-asian-width "^1.0.0"
     strip-ansi "^7.1.0"
 
-"strip-ansi-cjs@npm:strip-ansi@^6.0.1", strip-ansi@^6.0.0, strip-ansi@^6.0.1:
+"strip-ansi-cjs@npm:strip-ansi@^6.0.1":
+  version "6.0.1"
+  resolved "https://registry.yarnpkg.com/strip-ansi/-/strip-ansi-6.0.1.tgz#9e26c63d30f53443e9489495b2105d37b67a85d9"
+  integrity sha512-Y38VPSHcqkFrCpFnQ9vuSXmquuv5oXOKpGeT6aGrr3o3Gc9AlVa6JBfUSOCnbxGGZF+/0ooI7KrPuUSztUdU5A==
+  dependencies:
+    ansi-regex "^5.0.1"
+
+strip-ansi@^6.0.0, strip-ansi@^6.0.1:
   version "6.0.1"
   resolved "https://registry.yarnpkg.com/strip-ansi/-/strip-ansi-6.0.1.tgz#9e26c63d30f53443e9489495b2105d37b67a85d9"
   integrity sha512-Y38VPSHcqkFrCpFnQ9vuSXmquuv5oXOKpGeT6aGrr3o3Gc9AlVa6JBfUSOCnbxGGZF+/0ooI7KrPuUSztUdU5A==
@@ -3538,6 +3666,11 @@ toidentifier@1.0.1:
   resolved "https://registry.yarnpkg.com/toidentifier/-/toidentifier-1.0.1.tgz#3be34321a88a820ed1bd80dfaa33e479fbb8dd35"
   integrity sha512-o5sSPKEkg/DIQNmH43V0/uerLrpzVedkUh8tGNvaeXpfpuwjKenlSox/2O/BTlZUtEe+JG7s5YhEz608PlAHRA==
 
+tslib@2.3.0:
+  version "2.3.0"
+  resolved "https://registry.yarnpkg.com/tslib/-/tslib-2.3.0.tgz#803b8cdab3e12ba581a4ca41c8839bbb0dacb09e"
+  integrity sha512-N82ooyxVNm6h1riLCoyS9e3fuJ3AMG2zIZs2Gd1ATcSFjSA23Q0fzjjZeh0jbJvWVDZ0cJT8yaNNaaXHzueNjg==
+
 tslib@^2.1.0, tslib@^2.3.0, tslib@^2.4.0:
   version "2.8.1"
   resolved "https://registry.yarnpkg.com/tslib/-/tslib-2.8.1.tgz#612efe4ed235d567e8aba5f2a5fab70280ade83f"
@@ -3566,10 +3699,32 @@ type-is@^2.0.0, type-is@^2.0.1:
     media-typer "^1.1.0"
     mime-types "^3.0.0"
 
-typescript@~5.9.2:
-  version "5.9.2"
-  resolved "https://registry.yarnpkg.com/typescript/-/typescript-5.9.2.tgz#d93450cddec5154a2d5cabe3b8102b83316fb2a6"
-  integrity sha512-CWBzXQrc/qOkhidw1OzBTQuYRbfyxDXJMVJ1XNwUHGROVmuaeiEm3OslpZ1RV96d7SKKjZKrSJu3+t/xlw3R9A==
+typescript@~7.1.0:
+  version "7.1.2"
+  resolved "https://registry.yarnpkg.com/typescript/-/typescript-7.1.2.tgz#b78526b9895c0c21b4853a4c2ac5330f970b5867"
+  integrity sha512-cdQgy9zeZD9/O33DgeCRmRCC2Krndfwy28I/iE3smiIe94nXIxVHOHTWDa/uVFOXVjsUlc6IWAgtn7cGAVIEog==
+  optionalDependencies:
+    "@typescript/typescript-aix-ppc64" "7.1.2"
+    "@typescript/typescript-android-arm64" "7.1.2"
+    "@typescript/typescript-darwin-arm64" "7.1.2"
+    "@typescript/typescript-darwin-x64" "7.1.2"
+    "@typescript/typescript-freebsd-arm64" "7.1.2"
+    "@typescript/typescript-freebsd-x64" "7.1.2"
+    "@typescript/typescript-linux-arm" "7.1.2"
+    "@typescript/typescript-linux-arm64" "7.1.2"
+    "@typescript/typescript-linux-loong64" "7.1.2"
+    "@typescript/typescript-linux-mips64el" "7.1.2"
+    "@typescript/typescript-linux-ppc64" "7.1.2"
+    "@typescript/typescript-linux-riscv64" "7.1.2"
+    "@typescript/typescript-linux-s390x" "7.1.2"
+    "@typescript/typescript-linux-x64" "7.1.2"
+    "@typescript/typescript-netbsd-arm64" "7.1.2"
+    "@typescript/typescript-netbsd-x64" "7.1.2"
+    "@typescript/typescript-openbsd-arm64" "7.1.2"
+    "@typescript/typescript-openbsd-x64" "7.1.2"
+    "@typescript/typescript-sunos-x64" "7.1.2"
+    "@typescript/typescript-win32-arm64" "7.1.2"
+    "@typescript/typescript-win32-x64" "7.1.2"
 
 unique-filename@^4.0.0:
   version "4.0.0"
